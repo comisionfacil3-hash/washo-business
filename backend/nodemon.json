@@ -1,0 +1,10 @@
+{
+  "watch": ["src"],
+  "ignore": [
+    "sessions/**",
+    "*.log",
+    "node_modules/**"
+  ],
+  "ext": "js,json",
+  "exec": "node src/server.js"
+}
